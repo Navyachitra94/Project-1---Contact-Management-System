@@ -1,0 +1,1147 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" />
+    <script type="text/javascript" src="jquery-1.7.1.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>
+    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <br/>
+      <span class="top-banner-font-1">1 suite, 9 failed tests</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Contact_Management_Suite" class="navigator-link">
+              <span class="suite-name border-failed">Contact Management Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Contact_Management_Suite" class="navigator-link ">
+                    <span>D:\GUVI\Software\Project1-ContactManagementSystem\testng.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Contact_Management_Suite" class="navigator-link ">
+                    <span class="test-stats">5 tests</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Contact_Management_Suite" class="navigator-link ">
+                    <span>0 groups</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Contact_Management_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Contact_Management_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Contact_Management_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Contact_Management_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">21 methods, 9 failed,  5 skipped,  7 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Contact_Management_Suite" class="hide-methods failed suite-Contact_Management_Suite"> (hide)</a> <!-- hide-methods failed suite-Contact_Management_Suite -->
+                      <a href="#" panel-name="suite-Contact_Management_Suite" class="show-methods failed suite-Contact_Management_Suite"> (show)</a> <!-- show-methods failed suite-Contact_Management_Suite -->
+                    </span>
+                    <div class="method-list-content failed suite-Contact_Management_Suite">
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC004_SessionNavigationTests" class="method navigator-link" hash-for-method="testCannotGoBackToContactListAfterLogout(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)">testCannotGoBackToContactListAfterLogout(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC004_SessionNavigationTests" class="method navigator-link" hash-for-method="testLoginRequiredToAccessContactList">testLoginRequiredToAccessContactList</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC003_AddContactFunctionality" class="method navigator-link" hash-for-method="verifyDuplicateContact(Sangi, Jones, 1985-09-09, rick1763979904378@gmail.com, 8888888888, Street A, Street B, Chennai, TN, ...)">verifyDuplicateContact(Sangi, Jones, 1985-09-09, rick1763979904378@gmail.com, 8888888888, Street A, Street B, Chennai, TN, ...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC003_AddContactFunctionality" class="method navigator-link" hash-for-method="verifyFormReset(Karim, bhai, 1995-07-20, sarah1763979916413@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)">verifyFormReset(Karim, bhai, 1995-07-20, sarah1763979916413@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC003_AddContactFunctionality" class="method navigator-link" hash-for-method="verifyInvalidPhone(Lathika, shah, 1995-07-20, test@gmail.com, abcd12345, Street 1, Street 2, Hyderabad, Telangana, 5000...)">verifyInvalidPhone(Lathika, shah, 1995-07-20, test@gmail.com, abcd12345, Street 1, Street 2, Hyderabad, Telangana, 5000...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC001_LoginFunctionality" class="method navigator-link" hash-for-method="verifyLoginWithEmptyFields(, , FIELD_REQUIRED)">verifyLoginWithEmptyFields(, , FIELD_REQUIRED)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC001_LoginFunctionality" class="method navigator-link" hash-for-method="verifyLoginWithIncorrectPassword(karim@gmail.com, 123, Incorrect email or password)">verifyLoginWithIncorrectPassword(karim@gmail.com, 123, Incorrect email or password)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC001_LoginFunctionality" class="method navigator-link" hash-for-method="verifyLoginWithInvalidEmailFormat(234/com, 8777, INVALID_EMAIL_FORMAT)">verifyLoginWithInvalidEmailFormat(234/com, 8777, INVALID_EMAIL_FORMAT)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC003_AddContactFunctionality" class="method navigator-link" hash-for-method="verifyMissingRequiredFields(, , 1990-01-01, test@gmail.com, 9876543210, Street 1, Street 2, Hyd, TS, 500001, India, FIELD_REQUIR...)">verifyMissingRequiredFields(, , 1990-01-01, test@gmail.com, 9876543210, Street 1, Street 2, Hyd, TS, 500001, India, FIELD_REQUIR...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content failed suite-Contact_Management_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title skipped">Skipped methods</span>
+                    <span class="show-or-hide-methods skipped">
+                      <a href="#" panel-name="suite-Contact_Management_Suite" class="hide-methods skipped suite-Contact_Management_Suite"> (hide)</a> <!-- hide-methods skipped suite-Contact_Management_Suite -->
+                      <a href="#" panel-name="suite-Contact_Management_Suite" class="show-methods skipped suite-Contact_Management_Suite"> (show)</a> <!-- show-methods skipped suite-Contact_Management_Suite -->
+                    </span>
+                    <div class="method-list-content skipped suite-Contact_Management_Suite">
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC002_SignUpFunctionality" class="method navigator-link" hash-for-method="verifyBlankFieldRegistration">verifyBlankFieldRegistration</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC002_SignUpFunctionality" class="method navigator-link" hash-for-method="verifyExistingEmailRegistration">verifyExistingEmailRegistration</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC002_SignUpFunctionality" class="method navigator-link" hash-for-method="verifyInvalidEmailFormat">verifyInvalidEmailFormat</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC002_SignUpFunctionality" class="method navigator-link" hash-for-method="verifyPasswordMismatch">verifyPasswordMismatch</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="skipped.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC002_SignUpFunctionality" class="method navigator-link" hash-for-method="verifyValidSignUp">verifyValidSignUp</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content skipped suite-Contact_Management_Suite -->
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Contact_Management_Suite" class="hide-methods passed suite-Contact_Management_Suite"> (hide)</a> <!-- hide-methods passed suite-Contact_Management_Suite -->
+                      <a href="#" panel-name="suite-Contact_Management_Suite" class="show-methods passed suite-Contact_Management_Suite"> (show)</a> <!-- show-methods passed suite-Contact_Management_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Contact_Management_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC007_UIResponsivenessTests" class="method navigator-link" hash-for-method="testContactFormAlignment(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)">testContactFormAlignment(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC004_SessionNavigationTests" class="method navigator-link" hash-for-method="testLoginStatePersistsOnRefresh(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)">testLoginStatePersistsOnRefresh(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC004_SessionNavigationTests" class="method navigator-link" hash-for-method="testLogoutRedirectsToLoginPage(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)">testLogoutRedirectsToLoginPage(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC007_UIResponsivenessTests" class="method navigator-link" hash-for-method="testToastMessageAfterDeletingContact(Karim, bhai, 1995-07-20, sarah1763980026778@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)">testToastMessageAfterDeletingContact(Karim, bhai, 1995-07-20, sarah1763980026778@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC003_AddContactFunctionality" class="method navigator-link" hash-for-method="verifyAddContactValid(Karim, bhai, 1995-07-20, sarah1763979892400@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)">verifyAddContactValid(Karim, bhai, 1995-07-20, sarah1763979892400@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC001_LoginFunctionality" class="method navigator-link" hash-for-method="verifyLoginWithValidCredentials(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)">verifyLoginWithValidCredentials(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Contact_Management_Suite" title="test.TC001_LoginFunctionality" class="method navigator-link" hash-for-method="verifyPasswordFieldMasksInput(Pass@123)">verifyPasswordFieldMasksInput(Pass@123)</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Contact_Management_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Contact_Management_Suite" class="panel Contact_Management_Suite">
+          <div class="suite-Contact_Management_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">test.TC001_LoginFunctionality</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoginWithEmptyFields(, , FIELD_REQUIRED)">
+                  </a> <!-- verifyLoginWithEmptyFields(, , FIELD_REQUIRED) -->
+                  <span class="method-name">verifyLoginWithEmptyFields</span>
+                  <span class="parameters">(, , FIELD_REQUIRED)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected HTML5 required-field validation for empty fields. expected [true] but found [false]
+	at test.TC001_LoginFunctionality.verifyLoginWithEmptyFields(TC001_LoginFunctionality.java:84)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoginWithIncorrectPassword(karim@gmail.com, 123, Incorrect email or password)">
+                  </a> <!-- verifyLoginWithIncorrectPassword(karim@gmail.com, 123, Incorrect email or password) -->
+                  <span class="method-name">verifyLoginWithIncorrectPassword</span>
+                  <span class="parameters">(karim@gmail.com, 123, Incorrect email or password)</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for url to contain &quot;login&quot;. Current url: &quot;https://thinking-tester-contact-list.herokuapp.com/&quot; (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;16.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\frank\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58795}, goog:processID: 18996, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58795/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: d3155ff0c1893b8ced12ffefc56427fc
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at test.TC001_LoginFunctionality.verifyLoginWithIncorrectPassword(TC001_LoginFunctionality.java:52)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoginWithInvalidEmailFormat(234/com, 8777, INVALID_EMAIL_FORMAT)">
+                  </a> <!-- verifyLoginWithInvalidEmailFormat(234/com, 8777, INVALID_EMAIL_FORMAT) -->
+                  <span class="method-name">verifyLoginWithInvalidEmailFormat</span>
+                  <span class="parameters">(234/com, 8777, INVALID_EMAIL_FORMAT)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Expected browser HTML5 invalid email format validation. expected [false] but found [true]
+	at test.TC001_LoginFunctionality.verifyLoginWithInvalidEmailFormat(TC001_LoginFunctionality.java:108)
+... Removed 28 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Contact_Management_Suite-class-failed -->
+          <div class="suite-Contact_Management_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">test.TC004_SessionNavigationTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testCannotGoBackToContactListAfterLogout(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)">
+                  </a> <!-- testCannotGoBackToContactListAfterLogout(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE) -->
+                  <span class="method-name">testCannotGoBackToContactListAfterLogout</span>
+                  <span class="parameters">(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: submit (tried for 8 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;16.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\frank\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59317}, goog:processID: 16496, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59317/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 37d045125fae511e56476b133ed5dd6e
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at test.TC004_SessionNavigationTests.testCannotGoBackToContactListAfterLogout(TC004_SessionNavigationTests.java:99)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginRequiredToAccessContactList">
+                  </a> <!-- testLoginRequiredToAccessContactList -->
+                  <span class="method-name">testLoginRequiredToAccessContactList</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.id: submit (tried for 8 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;16.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\frank\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59600}, goog:processID: 22104, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59600/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 55a35c11b3581925dd9b980cf1a9c2c4
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at test.TC004_SessionNavigationTests.testLoginRequiredToAccessContactList(TC004_SessionNavigationTests.java:76)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Contact_Management_Suite-class-failed -->
+          <div class="suite-Contact_Management_Suite-class-failed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="failed.png"/>
+              <span class="class-name">test.TC003_AddContactFunctionality</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyDuplicateContact(Sangi, Jones, 1985-09-09, rick1763979904378@gmail.com, 8888888888, Street A, Street B, Chennai, TN, ...)">
+                  </a> <!-- verifyDuplicateContact(Sangi, Jones, 1985-09-09, rick1763979904378@gmail.com, 8888888888, Street A, Street B, Chennai, TN, ...) -->
+                  <span class="method-name">verifyDuplicateContact</span>
+                  <span class="parameters">(Sangi, Jones, 1985-09-09, rick1763979904378@gmail.com, 8888888888, Street A, Street B, Chennai, TN, 600001, India, DUPLICATE)</span>
+                  <div class="stack-trace">org.openqa.selenium.StaleElementReferenceException: stale element reference: stale element not found
+  (Session info: chrome=142.0.7444.177)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#stale-element-reference-exception
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;16.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [aca703d7d4db95822f80092d124cc336, clearElement {id=f.7736AC15DF8E16F3DFDBE0AADD4BD7E5.d.464C9BC936CD9EADBDE7A103CB95BCFB.e.30}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\frank\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63540}, goog:processID: 18752, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63540/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Element: [[ChromeDriver: chrome on windows (aca703d7d4db95822f80092d124cc336)] -&gt; id: firstName]
+Session ID: aca703d7d4db95822f80092d124cc336
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.RemoteWebElement.execute(RemoteWebElement.java:223)
+	at org.openqa.selenium.remote.RemoteWebElement.clear(RemoteWebElement.java:129)
+	at Pages.ContactPage.enterFirstName(ContactPage.java:50)
+	at Pages.ContactPage.addContact(ContactPage.java:226)
+	at test.TC003_AddContactFunctionality.verifyDuplicateContact(TC003_AddContactFunctionality.java:130)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyFormReset(Karim, bhai, 1995-07-20, sarah1763979916413@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)">
+                  </a> <!-- verifyFormReset(Karim, bhai, 1995-07-20, sarah1763979916413@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...) -->
+                  <span class="method-name">verifyFormReset</span>
+                  <span class="parameters">(Karim, bhai, 1995-07-20, sarah1763979916413@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Telangana, 500001, India, SUCCESS)</span>
+                  <div class="stack-trace">java.lang.AssertionError: Form fields should reset for new entry. expected [] but found [Karim]
+	at test.TC003_AddContactFunctionality.verifyFormReset(TC003_AddContactFunctionality.java:167)
+... Removed 30 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyInvalidPhone(Lathika, shah, 1995-07-20, test@gmail.com, abcd12345, Street 1, Street 2, Hyderabad, Telangana, 5000...)">
+                  </a> <!-- verifyInvalidPhone(Lathika, shah, 1995-07-20, test@gmail.com, abcd12345, Street 1, Street 2, Hyderabad, Telangana, 5000...) -->
+                  <span class="method-name">verifyInvalidPhone</span>
+                  <span class="parameters">(Lathika, shah, 1995-07-20, test@gmail.com, abcd12345, Street 1, Street 2, Hyderabad, Telangana, 500001, India, INVALID_PHONE)</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .error (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;16.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\frank\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:63019}, goog:processID: 16992, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:63019/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 300f51b74576b35e5d080a4adead7fd5
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at test.TC003_AddContactFunctionality.verifyInvalidPhone(TC003_AddContactFunctionality.java:100)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyMissingRequiredFields(, , 1990-01-01, test@gmail.com, 9876543210, Street 1, Street 2, Hyd, TS, 500001, India, FIELD_REQUIR...)">
+                  </a> <!-- verifyMissingRequiredFields(, , 1990-01-01, test@gmail.com, 9876543210, Street 1, Street 2, Hyd, TS, 500001, India, FIELD_REQUIR...) -->
+                  <span class="method-name">verifyMissingRequiredFields</span>
+                  <span class="parameters">(, , 1990-01-01, test@gmail.com, 9876543210, Street 1, Street 2, Hyd, TS, 500001, India, FIELD_REQUIRED)</span>
+                  <div class="stack-trace">org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.cssSelector: .error (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;16.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\frank\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59279}, goog:processID: 24788, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59279/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 0897c5e8049de48fc20b721c7573f7f0
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:228)
+	at test.TC003_AddContactFunctionality.verifyMissingRequiredFields(TC003_AddContactFunctionality.java:75)
+... Removed 25 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Contact_Management_Suite-class-failed -->
+          <div class="suite-Contact_Management_Suite-class-skipped">
+            <div class="main-panel-header rounded-window-top">
+              <img src="skipped.png"/>
+              <span class="class-name">test.TC002_SignUpFunctionality</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyBlankFieldRegistration">
+                  </a> <!-- verifyBlankFieldRegistration -->
+                  <span class="method-name">verifyBlankFieldRegistration</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#login&quot;}
+  (Session info: chrome=142.0.7444.177)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;16.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9979c853f97e60b392f7cbb14fd3f204, findElement {using=id, value=login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\frank\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53772}, goog:processID: 11556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53772/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9979c853f97e60b392f7cbb14fd3f204
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at utils.TestBase.setUp(TestBase.java:54)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyExistingEmailRegistration">
+                  </a> <!-- verifyExistingEmailRegistration -->
+                  <span class="method-name">verifyExistingEmailRegistration</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#login&quot;}
+  (Session info: chrome=142.0.7444.177)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;16.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9979c853f97e60b392f7cbb14fd3f204, findElement {using=id, value=login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\frank\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53772}, goog:processID: 11556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53772/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9979c853f97e60b392f7cbb14fd3f204
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at utils.TestBase.setUp(TestBase.java:54)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyInvalidEmailFormat">
+                  </a> <!-- verifyInvalidEmailFormat -->
+                  <span class="method-name">verifyInvalidEmailFormat</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#login&quot;}
+  (Session info: chrome=142.0.7444.177)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;16.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9979c853f97e60b392f7cbb14fd3f204, findElement {using=id, value=login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\frank\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53772}, goog:processID: 11556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53772/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9979c853f97e60b392f7cbb14fd3f204
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at utils.TestBase.setUp(TestBase.java:54)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPasswordMismatch">
+                  </a> <!-- verifyPasswordMismatch -->
+                  <span class="method-name">verifyPasswordMismatch</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#login&quot;}
+  (Session info: chrome=142.0.7444.177)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;16.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9979c853f97e60b392f7cbb14fd3f204, findElement {using=id, value=login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\frank\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53772}, goog:processID: 11556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53772/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9979c853f97e60b392f7cbb14fd3f204
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at utils.TestBase.setUp(TestBase.java:54)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyValidSignUp">
+                  </a> <!-- verifyValidSignUp -->
+                  <span class="method-name">verifyValidSignUp</span>
+                  <div class="stack-trace">org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {&quot;method&quot;:&quot;css selector&quot;,&quot;selector&quot;:&quot;#login&quot;}
+  (Session info: chrome=142.0.7444.177)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: &apos;4.20.0&apos;, revision: &apos;866c76ca80&apos;
+System info: os.name: &apos;Windows 10&apos;, os.arch: &apos;amd64&apos;, os.version: &apos;10.0&apos;, java.version: &apos;16.0.2&apos;
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [9979c853f97e60b392f7cbb14fd3f204, findElement {using=id, value=login}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.177, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\frank\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53772}, goog:processID: 11556, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53772/devtoo..., se:cdpVersion: 142.0.7444.177, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 9979c853f97e60b392f7cbb14fd3f204
+	at org.openqa.selenium.remote.ErrorCodec.decode(ErrorCodec.java:167)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:138)
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:50)
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:190)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:216)
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:174)
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:518)
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165)
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:66)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:355)
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:349)
+	at utils.TestBase.setUp(TestBase.java:54)
+... Removed 33 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Contact_Management_Suite-class-skipped -->
+          <div class="suite-Contact_Management_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.TC001_LoginFunctionality</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyLoginWithValidCredentials(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)">
+                  </a> <!-- verifyLoginWithValidCredentials(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE) -->
+                  <span class="method-name">verifyLoginWithValidCredentials</span>
+                  <span class="parameters">(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyPasswordFieldMasksInput(Pass@123)">
+                  </a> <!-- verifyPasswordFieldMasksInput(Pass@123) -->
+                  <span class="method-name">verifyPasswordFieldMasksInput</span>
+                  <span class="parameters">(Pass@123)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Contact_Management_Suite-class-passed -->
+          <div class="suite-Contact_Management_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.TC007_UIResponsivenessTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testContactFormAlignment(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)">
+                  </a> <!-- testContactFormAlignment(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE) -->
+                  <span class="method-name">testContactFormAlignment</span>
+                  <span class="parameters">(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testToastMessageAfterDeletingContact(Karim, bhai, 1995-07-20, sarah1763980026778@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)">
+                  </a> <!-- testToastMessageAfterDeletingContact(Karim, bhai, 1995-07-20, sarah1763980026778@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...) -->
+                  <span class="method-name">testToastMessageAfterDeletingContact</span>
+                  <span class="parameters">(Karim, bhai, 1995-07-20, sarah1763980026778@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Telangana, 500001, India, SUCCESS)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Contact_Management_Suite-class-passed -->
+          <div class="suite-Contact_Management_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.TC004_SessionNavigationTests</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLoginStatePersistsOnRefresh(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)">
+                  </a> <!-- testLoginStatePersistsOnRefresh(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE) -->
+                  <span class="method-name">testLoginStatePersistsOnRefresh</span>
+                  <span class="parameters">(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="testLogoutRedirectsToLoginPage(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)">
+                  </a> <!-- testLogoutRedirectsToLoginPage(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE) -->
+                  <span class="method-name">testLogoutRedirectsToLoginPage</span>
+                  <span class="parameters">(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Contact_Management_Suite-class-passed -->
+          <div class="suite-Contact_Management_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">test.TC003_AddContactFunctionality</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="verifyAddContactValid(Karim, bhai, 1995-07-20, sarah1763979892400@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)">
+                  </a> <!-- verifyAddContactValid(Karim, bhai, 1995-07-20, sarah1763979892400@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...) -->
+                  <span class="method-name">verifyAddContactValid</span>
+                  <span class="parameters">(Karim, bhai, 1995-07-20, sarah1763979892400@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Telangana, 500001, India, SUCCESS)</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Contact_Management_Suite-class-passed -->
+        </div> <!-- panel Contact_Management_Suite -->
+        <div panel-name="test-xml-Contact_Management_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">D:\GUVI\Software\Project1-ContactManagementSystem\testng.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;http://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Contact Management Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;LoginTests&quot;&gt;
+    &lt;parameter name=&quot;pageType&quot; value=&quot;login&quot;/&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;test.TC001_LoginFunctionality&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- LoginTests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;SignUpTests&quot;&gt;
+    &lt;parameter name=&quot;pageType&quot; value=&quot;signUp&quot;/&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;test.TC002_SignUpFunctionality&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- SignUpTests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;AddContactTests&quot;&gt;
+    &lt;parameter name=&quot;pageType&quot; value=&quot;login&quot;/&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;test.TC003_AddContactFunctionality&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- AddContactTests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;SessionNavigationTests&quot;&gt;
+    &lt;parameter name=&quot;pageType&quot; value=&quot;login&quot;/&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;test.TC004_SessionNavigationTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- SessionNavigationTests --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;UIResponsivenessTests&quot;&gt;
+    &lt;parameter name=&quot;pageType&quot; value=&quot;login&quot;/&gt;
+    &lt;parameter name=&quot;browser&quot; value=&quot;chrome&quot;/&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;test.TC007_UIResponsivenessTests&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- UIResponsivenessTests --&gt;
+&lt;/suite&gt; &lt;!-- Contact Management Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Contact_Management_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Contact Management Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">LoginTests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">SignUpTests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">AddContactTests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">SessionNavigationTests (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">UIResponsivenessTests (1 class)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Contact_Management_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Contact Management Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Contact_Management_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Contact Management Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Contact_Management_Suite');
+function tableData_Contact_Management_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(21);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'verifyInvalidPhone')
+data.setCell(0, 2, 'test.TC003_AddContactFunctionality')
+data.setCell(0, 3, 16739);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'verifyMissingRequiredFields')
+data.setCell(1, 2, 'test.TC003_AddContactFunctionality')
+data.setCell(1, 3, 16375);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'testCannotGoBackToContactListAfterLogout')
+data.setCell(2, 2, 'test.TC004_SessionNavigationTests')
+data.setCell(2, 3, 13384);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'verifyLoginWithIncorrectPassword')
+data.setCell(3, 2, 'test.TC001_LoginFunctionality')
+data.setCell(3, 3, 11736);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'testLoginRequiredToAccessContactList')
+data.setCell(4, 2, 'test.TC004_SessionNavigationTests')
+data.setCell(4, 3, 9626);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'verifyFormReset')
+data.setCell(5, 2, 'test.TC003_AddContactFunctionality')
+data.setCell(5, 3, 7069);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'verifyAddContactValid')
+data.setCell(6, 2, 'test.TC003_AddContactFunctionality')
+data.setCell(6, 3, 7023);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'verifyDuplicateContact')
+data.setCell(7, 2, 'test.TC003_AddContactFunctionality')
+data.setCell(7, 3, 6995);
+data.setCell(8, 0, 8)
+data.setCell(8, 1, 'testLogoutRedirectsToLoginPage')
+data.setCell(8, 2, 'test.TC004_SessionNavigationTests')
+data.setCell(8, 3, 4514);
+data.setCell(9, 0, 9)
+data.setCell(9, 1, 'testLoginStatePersistsOnRefresh')
+data.setCell(9, 2, 'test.TC004_SessionNavigationTests')
+data.setCell(9, 3, 4126);
+data.setCell(10, 0, 10)
+data.setCell(10, 1, 'testToastMessageAfterDeletingContact')
+data.setCell(10, 2, 'test.TC007_UIResponsivenessTests')
+data.setCell(10, 3, 3927);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'testContactFormAlignment')
+data.setCell(11, 2, 'test.TC007_UIResponsivenessTests')
+data.setCell(11, 3, 3276);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'verifyLoginWithValidCredentials')
+data.setCell(12, 2, 'test.TC001_LoginFunctionality')
+data.setCell(12, 3, 2594);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'verifyLoginWithEmptyFields')
+data.setCell(13, 2, 'test.TC001_LoginFunctionality')
+data.setCell(13, 3, 1430);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'verifyLoginWithInvalidEmailFormat')
+data.setCell(14, 2, 'test.TC001_LoginFunctionality')
+data.setCell(14, 3, 1215);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'verifyPasswordFieldMasksInput')
+data.setCell(15, 2, 'test.TC001_LoginFunctionality')
+data.setCell(15, 3, 890);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'verifyExistingEmailRegistration')
+data.setCell(16, 2, 'test.TC002_SignUpFunctionality')
+data.setCell(16, 3, 0);
+data.setCell(17, 0, 17)
+data.setCell(17, 1, 'verifyPasswordMismatch')
+data.setCell(17, 2, 'test.TC002_SignUpFunctionality')
+data.setCell(17, 3, 0);
+data.setCell(18, 0, 18)
+data.setCell(18, 1, 'verifyBlankFieldRegistration')
+data.setCell(18, 2, 'test.TC002_SignUpFunctionality')
+data.setCell(18, 3, 0);
+data.setCell(19, 0, 19)
+data.setCell(19, 1, 'verifyInvalidEmailFormat')
+data.setCell(19, 2, 'test.TC002_SignUpFunctionality')
+data.setCell(19, 3, 0);
+data.setCell(20, 0, 20)
+data.setCell(20, 1, 'verifyValidSignUp')
+data.setCell(20, 2, 'test.TC002_SignUpFunctionality')
+data.setCell(20, 3, 0);
+window.suiteTableData['Contact_Management_Suite']= { tableData: data, tableDiv: 'times-div-Contact_Management_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 1 minutes</span>
+              <div id="times-div-Contact_Management_Suite">
+              </div> <!-- times-div-Contact_Management_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Contact_Management_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Contact Management Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Contact_Management_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">0 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Contact_Management_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.TC007_UIResponsivenessTests</div> <!-- chronological-class-name -->
+              <div class="configuration-suite before">
+                <span class="method-name">setUpReport</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-suite before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.TC001_LoginFunctionality</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC001_LoginFunctionality.verifyLoginWithEmptyFields(java.lang.String...)</span>
+                <span class="method-start">581 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyLoginWithEmptyFields(, , FIELD_REQUIRED)</span>
+                <span class="method-start">6505 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">7940 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC001_LoginFunctionality.verifyLoginWithIncorrectPassword(java.lang....)</span>
+                <span class="method-start">8270 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyLoginWithIncorrectPassword(karim@gmail.com, 123, Incorrect email or password)</span>
+                <span class="method-start">12286 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">24033 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC001_LoginFunctionality.verifyLoginWithInvalidEmailFormat(java.lang...)</span>
+                <span class="method-start">24371 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyLoginWithInvalidEmailFormat(234/com, 8777, INVALID_EMAIL_FORMAT)</span>
+                <span class="method-start">28093 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">29309 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC001_LoginFunctionality.verifyLoginWithValidCredentials(java.lang.S...)</span>
+                <span class="method-start">29648 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyLoginWithValidCredentials(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</span>
+                <span class="method-start">33606 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">36201 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC001_LoginFunctionality.verifyPasswordFieldMasksInput(java.lang.Str...)</span>
+                <span class="method-start">36479 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyPasswordFieldMasksInput(Pass@123)</span>
+                <span class="method-start">40311 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">41202 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.TC002_SignUpFunctionality</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">setUp(chrome, signUp, public void test.TC002_SignUpFunctionality.verifyBlankFieldRegistration(java.lang.St...)</span>
+                <span class="method-start">41550 ms</span>
+              </div> <!-- configuration-method before -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.TC003_AddContactFunctionality</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC003_AddContactFunctionality.verifyAddContactValid(java.lang.String...)</span>
+                <span class="method-start">46416 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">verifyAddContactValid(Karim, bhai, 1995-07-20, sarah1763979892400@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)</span>
+                <span class="method-start">51024 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">58050 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC003_AddContactFunctionality.verifyDuplicateContact(java.lang.Strin...)</span>
+                <span class="method-start">58395 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyDuplicateContact(Sangi, Jones, 1985-09-09, rick1763979904378@gmail.com, 8888888888, Street A, Street B, Chennai, TN, ...)</span>
+                <span class="method-start">63111 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">70109 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC003_AddContactFunctionality.verifyFormReset(java.lang.String,java....)</span>
+                <span class="method-start">70429 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyFormReset(Karim, bhai, 1995-07-20, sarah1763979916413@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)</span>
+                <span class="method-start">74711 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">81782 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC003_AddContactFunctionality.verifyInvalidPhone(java.lang.String,ja...)</span>
+                <span class="method-start">82088 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyInvalidPhone(Lathika, shah, 1995-07-20, test@gmail.com, abcd12345, Street 1, Street 2, Hyderabad, Telangana, 5000...)</span>
+                <span class="method-start">85926 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">102666 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC003_AddContactFunctionality.verifyMissingRequiredFields(java.lang....)</span>
+                <span class="method-start">102995 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">verifyMissingRequiredFields(, , 1990-01-01, test@gmail.com, 9876543210, Street 1, Street 2, Hyd, TS, 500001, India, FIELD_REQUIR...)</span>
+                <span class="method-start">107195 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">123573 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.TC004_SessionNavigationTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC004_SessionNavigationTests.testLogoutRedirectsToLoginPage(java.lan...)</span>
+                <span class="method-start">123933 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLogoutRedirectsToLoginPage(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</span>
+                <span class="method-start">127906 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">132421 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC004_SessionNavigationTests.testLoginStatePersistsOnRefresh(java.la...)</span>
+                <span class="method-start">132664 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testLoginStatePersistsOnRefresh(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</span>
+                <span class="method-start">136569 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">140696 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC004_SessionNavigationTests.testLoginRequiredToAccessContactList())</span>
+                <span class="method-start">140966 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testLoginRequiredToAccessContactList</span>
+                <span class="method-start">144979 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">154607 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC004_SessionNavigationTests.testCannotGoBackToContactListAfterLogou...)</span>
+                <span class="method-start">154940 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <img src="failed.png">
+                </img>
+                <span class="method-name">testCannotGoBackToContactListAfterLogout(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</span>
+                <span class="method-start">159231 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">172617 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.TC007_UIResponsivenessTests</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC007_UIResponsivenessTests.testContactFormAlignment(java.lang.Strin...)</span>
+                <span class="method-start">172978 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testContactFormAlignment(sarah@gmail.com, Pass@123, CONTACT_LIST_PAGE)</span>
+                <span class="method-start">177186 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">180463 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">setUp(chrome, login, public void test.TC007_UIResponsivenessTests.testToastMessageAfterDeletingContact(jav...)</span>
+                <span class="method-start">180794 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">testToastMessageAfterDeletingContact(Karim, bhai, 1995-07-20, sarah1763980026778@gmail.com, 9876543210, Street 1, Street 2, Hyderabad, Te...)</span>
+                <span class="method-start">184823 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">tearDown</span>
+                <span class="method-start">188752 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-suite after">
+                <span class="method-name">tearDownReport</span>
+                <span class="method-start">189040 ms</span>
+              </div> <!-- configuration-suite after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">test.TC002_SignUpFunctionality</div> <!-- chronological-class-name -->
+              <div class="test-method">
+                <span class="method-name">verifyBlankFieldRegistration</span>
+                <span class="method-start">-1763979845984 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyExistingEmailRegistration</span>
+                <span class="method-start">-1763979845984 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyInvalidEmailFormat</span>
+                <span class="method-start">-1763979845984 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyPasswordMismatch</span>
+                <span class="method-start">-1763979845984 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">verifyValidSignUp</span>
+                <span class="method-start">-1763979845984 ms</span>
+              </div> <!-- test-method -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+</html>

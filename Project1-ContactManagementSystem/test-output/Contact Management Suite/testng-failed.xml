@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Contact Management Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="LoginTests(failed)">
+    <parameter name="pageType" value="login"/>
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="test.TC001_LoginFunctionality">
+        <methods>
+          <include name="setUpReport"/>
+          <include name="tearDown"/>
+          <include name="verifyLoginWithInvalidEmailFormat" invocation-numbers="0"/>
+          <include name="tearDownReport"/>
+          <include name="verifyLoginWithIncorrectPassword" invocation-numbers="0"/>
+          <include name="verifyLoginWithEmptyFields" invocation-numbers="0"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- test.TC001_LoginFunctionality -->
+    </classes>
+  </test> <!-- LoginTests(failed) -->
+  <test thread-count="5" name="SignUpTests(failed)">
+    <parameter name="pageType" value="signUp"/>
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="test.TC002_SignUpFunctionality">
+        <methods>
+          <include name="setUpReport"/>
+          <include name="verifyValidSignUp"/>
+          <include name="verifyPasswordMismatch"/>
+          <include name="tearDown"/>
+          <include name="verifyInvalidEmailFormat"/>
+          <include name="verifyBlankFieldRegistration"/>
+          <include name="tearDownReport"/>
+          <include name="verifyExistingEmailRegistration"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- test.TC002_SignUpFunctionality -->
+    </classes>
+  </test> <!-- SignUpTests(failed) -->
+  <test thread-count="5" name="AddContactTests(failed)">
+    <parameter name="pageType" value="login"/>
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="test.TC003_AddContactFunctionality">
+        <methods>
+          <include name="setUpReport"/>
+          <include name="verifyFormReset" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="verifyMissingRequiredFields" invocation-numbers="0"/>
+          <include name="tearDownReport"/>
+          <include name="verifyDuplicateContact" invocation-numbers="0"/>
+          <include name="verifyInvalidPhone" invocation-numbers="0"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- test.TC003_AddContactFunctionality -->
+    </classes>
+  </test> <!-- AddContactTests(failed) -->
+  <test thread-count="5" name="SessionNavigationTests(failed)">
+    <parameter name="pageType" value="login"/>
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="test.TC004_SessionNavigationTests">
+        <methods>
+          <include name="setUpReport"/>
+          <include name="testCannotGoBackToContactListAfterLogout" invocation-numbers="0"/>
+          <include name="tearDown"/>
+          <include name="testLoginRequiredToAccessContactList"/>
+          <include name="tearDownReport"/>
+          <include name="setUp"/>
+        </methods>
+      </class> <!-- test.TC004_SessionNavigationTests -->
+    </classes>
+  </test> <!-- SessionNavigationTests(failed) -->
+</suite> <!-- Failed suite [Contact Management Suite] -->

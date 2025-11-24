@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<suite name="Contact Management Suite">
+
+    <!-- ========== LOGIN TESTS ========== -->
+    <test name="LoginTests">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="pageType" value="login"/>
+        <classes>
+            <class name="test.TC001_LoginFunctionality"/>
+        </classes>
+    </test>
+
+    <!-- ========== SIGNUP TESTS ========== -->
+    <test name="SignUpTests">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="pageType" value="signUp"/>
+        <classes>
+            <class name="test.TC002_SignUpFunctionality"/>
+        </classes>
+    </test>
+
+    <!-- ========== ADD CONTACT TESTS ========== -->
+    <test name="AddContactTests">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="pageType" value="login"/>
+        <classes>
+            <class name="test.TC003_AddContactFunctionality"/>
+        </classes>
+    </test>
+
+    <!-- ========== SESSION & NAVIGATION TESTS ========== -->
+    <test name="SessionNavigationTests">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="pageType" value="login"/>
+        <classes>
+            <class name="test.TC004_SessionNavigationTests"/>
+        </classes>
+    </test>
+
+    <!-- ========== UI & RESPONSIVENESS TESTS ========== -->
+    <test name="UIResponsivenessTests">
+        <parameter name="browser" value="chrome"/>
+        <parameter name="pageType" value="login"/>
+        <classes>
+            <class name="test.TC007_UIResponsivenessTests"/>
+        </classes>
+    </test>
+
+</suite>
